@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神雕销魂录_神雕同人武侠小说_神雕侠侣衍生剧情</title>
+<meta name="description" content="神雕销魂录是专注古风武侠的原创同人故事站，收录神雕销魂录最新章节、人物设定、分卷目录与读者互动解析。">
+<meta name="keywords" content="神雕销魂录,神雕同人,武侠小说,神雕侠侣衍生,古风武侠,江湖故事">
+<meta name="author" content="神雕销魂录">
+<link rel="canonical" href="https://www.shendiaoxiaohunlu.example/">
+<meta property="og:title" content="神雕销魂录_神雕同人武侠小说_神雕侠侣衍生剧情">
+<meta property="og:description" content="神雕销魂录原创武侠同人故事站，包含分卷目录、人物志、创作手记与读者点评。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "神雕销魂录",
+  "url": "https://www.shendiaoxiaohunlu.example/",
+  "description": "神雕销魂录原创古风武侠故事站，收录最新章节、人物设定与读者互动解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "神雕销魂录",
+    "url": "https://www.shendiaoxiaohunlu.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.shendiaoxiaohunlu.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1c2430;
+  --ink-2:#33414f;
+  --paper:#f4f7fa;
+  --paper-2:#e8eef4;
+  --brand:#1f5f7a;
+  --brand-2:#2e8fa0;
+  --brand-soft:#d9edf2;
+  --accent:#b8542f;
+  --accent-soft:#f7e3d8;
+  --line:#cfdbe4;
+  --white:#ffffff;
+  --shadow:0 6px 22px rgba(28,36,48,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.35;color:var(--ink);letter-spacing:.5px;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);margin:0 0 .6rem;}
+h2{font-size:clamp(1.35rem,3vw,1.95rem);margin:0 0 .8rem;}
+h3{font-size:clamp(1.08rem,2vw,1.28rem);margin:0 0 .5rem;}
+p{margin:0 0 1rem;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-family:"Songti SC",Georgia,serif;
+  font-weight:700;font-size:clamp(1.1rem,2.6vw,1.45rem);
+  color:var(--brand);letter-spacing:2px;
+}
+.logo svg{width:36px;height:36px;flex:0 0 auto;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  font-size:1rem;padding:.5rem .8rem;cursor:pointer;font-family:inherit;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  color:var(--ink-2);font-size:.96rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand);}
+.main-nav a[aria-current="true"]{font-weight:700;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#10384a 0%,#1f5f7a 45%,#2e8fa0 100%);
+  color:#eaf6f9;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.16),transparent 46%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{color:#fff;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:#cfe7ee;max-width:56ch;}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.65rem 1.4rem;border-radius:999px;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;font-family:inherit;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:#fff;color:var(--brand);font-weight:700;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--accent-soft);color:var(--accent);transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#eaf6f9;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.22);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-top:-2.2rem;position:relative;z-index:2;box-shadow:var(--shadow);}
+.stat{text-align:center;}
+.stat b{display:block;font-size:clamp(1.25rem,2.6vw,1.7rem);color:var(--brand);}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* Sections */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:70ch;margin-bottom:1.8rem;}
+.section-head .kicker{color:var(--accent);letter-spacing:3px;font-size:.8rem;display:block;margin-bottom:.3rem;}
+.section-alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--paper-2);}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.3rem;}
+.tag{font-size:.75rem;padding:.15rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand);}
+.tag.accent{background:var(--accent-soft);color:var(--accent);}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;font-size:.82rem;color:var(--ink-2);}
+.like-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;
+  font-family:inherit;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.search-box{margin-left:auto;display:flex;gap:.4rem;}
+.search-box input{
+  padding:.45rem .8rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;min-width:12rem;background:var(--white);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);}
+.empty-tip{color:var(--ink-2);font-size:.92rem;padding:.6rem 0;}
+
+/* Characters */
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.person{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;text-align:center;transition:transform .22s,box-shadow .22s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.person img{border-radius:50%;width:110px;height:110px;object-fit:cover;margin:0 auto .8rem;border:3px solid var(--brand-soft);}
+.person h3{margin-bottom:.2rem;}
+.person .role{font-size:.8rem;color:var(--accent);letter-spacing:1px;display:block;margin-bottom:.5rem;}
+.person p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-soft);}
+.timeline-item{position:relative;padding-bottom:1.6rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.05rem;top:.55rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline-item time{font-size:.82rem;color:var(--accent);letter-spacing:1px;}
+.timeline-item p{font-size:.93rem;color:var(--ink-2);margin:.3rem 0 0;}
+
+/* Two column */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.split img{width:100%;aspect-ratio:3/2;object-fit:cover;}
+
+/* FAQ */
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.1rem;margin-bottom:.7rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-2);}
+.faq summary{cursor:pointer;font-weight:700;font-size:1rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;}
+.faq details[open] summary::after{content:"－";}
+.faq p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink-2);}
+
+/* Quote */
+.quote-box{
+  background:linear-gradient(135deg,#123c4e,#2e8fa0);color:#eaf6f9;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.6rem);text-align:center;box-shadow:var(--shadow);
+}
+.quote-box p{font-size:clamp(1.05rem,2.2vw,1.35rem);max-width:60ch;margin:0 auto 1rem;}
+.quote-box cite{font-style:normal;font-size:.88rem;color:#b8dee8;letter-spacing:1px;}
+
+/* Footer */
+.site-footer{background:#14202b;color:#b9c8d3;padding:2.6rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:1.6rem;}
+.site-footer h3{color:#eaf6f9;font-size:1rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.35rem;font-size:.9rem;}
+.site-footer a{color:#b9c8d3;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8fa2b0;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,43,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:var(--white);border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 22px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal-close{
+  float:right;background:transparent;border:0;font-size:1.4rem;cursor:pointer;color:var(--ink-2);line-height:1;
+}
+.modal form{display:flex;flex-direction:column;gap:.7rem;}
+.modal textarea,.modal input{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.95rem;background:var(--paper);color:var(--ink);
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .split{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{width:100%;}
+  .main-nav ul{
+    display:none;flex-direction:column;gap:.2rem;padding:.6rem 0 .4rem;
+    border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  .main-nav ul.open{display:flex;}
+  .header-inner{flex-wrap:wrap;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .stats{grid-template-columns:1fr 1fr;margin-top:-1.4rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="神雕销魂录 首页">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" fill="#1f5f7a"/>
+        <path d="M13 31c4-9 8-13 11-13s7 4 11 13" fill="none" stroke="#eaf6f9" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="24" cy="15" r="3.2" fill="#eaf6f9"/>
+      </svg>
+      <span>神雕销魂录</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#chapters">分卷目录</a></li>
+        <li><a href="#world">江湖设定</a></li>
+        <li><a href="#people">人物志</a></li>
+        <li><a href="#news">连载动态</a></li>
+        <li><a href="#faq">读者问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">古风武侠 · 原创同人</span>
+        <h1>神雕销魂录</h1>
+        <p class="lead">一部以襄阳旧事为引的原创武侠同人长篇。刀剑之外，写的是人心取舍与江湖余温。神雕销魂录自开卷以来，以二十七卷篇幅重构群侠退隐之后的漫长岁月，让熟悉的名字在崭新的风尘里再走一程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始阅读</a>
+          <a class="btn btn-ghost" href="#people">查看人物志</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80" alt="神雕销魂录开篇场景：晨雾中的山谷与长桥，武侠江湖的起点" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="神雕销魂录 数据概览">
+      <div class="stat"><b>27</b><span>已完结分卷</span></div>
+      <div class="stat"><b>168</b><span>正文回目</span></div>
+      <div class="stat"><b>42</b><span>登场人物</span></div>
+      <div class="stat"><b>2026</b><span>年度修订版</span></div>
+    </div>
+  </div>
+
+  <section class="section" id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CHAPTERS</span>
+        <h2>神雕销魂录 分卷目录</h2>
+        <p>全书按“缘起—风尘—重会—归隐”四条线索编排，每一卷既可独立成篇，也在暗处彼此勾连。读者可按标签筛选心仪的篇章，也可用关键词检索回目名称。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="章节筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="江湖">江湖</button>
+        <button class="chip" data-tag="情感">情感</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="武学">武学</button>
+        <button class="chip" data-tag="归隐">归隐</button>
+        <div class="search-box">
+          <input type="search" id="chapterSearch" placeholder="搜索回目，如“襄阳”" aria-label="搜索神雕销魂录回目">
+        </div>
+      </div>
+
+      <div class="cards" id="chapterGrid">
+        <article class="card" data-tag="江湖" data-title="第四卷 铁枪庙夜语">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80" alt="神雕销魂录第四卷配图：夜色中的古老庙宇与山道" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">江湖</span><span class="tag accent">夜谈</span></div>
+            <h3>第四卷 · 铁枪庙夜语</h3>
+            <p>旧庙残烛，一杆铁枪横在案上。两位故人以琴声代言语，把二十年前的恩怨重新摊开，也把一段被江湖遗忘的旧约摆到了台前。</p>
+            <div class="card-meta">
+              <span>38,412 字</span>
+              <button class="like-btn" data-likes="126">赞 126</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="武学" data-title="第九卷 玉箫遗谱">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="神雕销魂录第九卷配图：雪夜中的山谷与远峰" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">武学</span><span class="tag accent">秘籍</span></div>
+            <h3>第九卷 · 玉箫遗谱</h3>
+            <p>半部残谱，一支旧箫。少年在雪线之外寻到音律与内功相合的法门，才明白所谓绝学，从来不在招式，而在持箫之人如何面对自己的心。</p>
+            <div class="card-meta">
+              <span>41,206 字</span>
+              <button class="like-btn" data-likes="203">赞 203</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="情感" data-title="第十三卷 断桥灯火">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="神雕销魂录第十三卷配图：林间晨光与石桥灯火" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">情感</span><span class="tag">重逢</span></div>
+            <h3>第十三卷 · 断桥灯火</h3>
+            <p>十年之别，一桥之隔。灯影里两人各自改名，谁也不肯先喊出旧日的称呼，只在桥头多站了一炷香的时间。</p>
+            <div class="card-meta">
+              <span>36,905 字</span>
+              <button class="like-btn" data-likes="318">赞 318</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="第十七卷 玄铁余音">
+          <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=80" alt="神雕销魂录第十七卷配图：密林中的石板与旧铁器" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">悬疑</span><span class="tag accent">秘辛</span></div>
+            <h3>第十七卷 · 玄铁余音</h3>
+            <p>一块玄铁、一段余音、三个彼此矛盾的证词。神雕销魂录在这一卷里放慢了刀光，用层层剥开的方式，让旧案在新雪中重新发白。</p>
+            <div class="card-meta">
+              <span>44,128 字</span>
+              <button class="like-btn" data-likes="176">赞 176</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="江湖" data-title="第二十二卷 襄阳西风">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="神雕销魂录第二十二卷配图：旷野西风与远处城垣剪影" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">江湖</span><span class="tag">城垣</span></div>
+            <h3>第二十二卷 · 襄阳西风</h3>
+            <p>西风起时，城头多了一队不知名的刀客。他们不谈国事，只问一句：当年守城的人，可还记得给过谁一盏热酒？</p>
+            <div class="card-meta">
+              <span>39,540 字</span>
+              <button class="like-btn" data-likes="241">赞 241</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="归隐" data-title="第二十七卷 归舟听雨">
+          <img src="https://images.unsplash.com/photo-1439853949127-fa647821eba0?auto=format&fit=crop&w=800&q=80" alt="神雕销魂录终卷配图：雨中的江面与一叶归舟" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">归隐</span><span class="tag accent">终章</span></div>
+            <h3>第二十七卷 · 归舟听雨</h3>
+            <p>收束全书的一卷。没有决斗，没有宣言，只有一叶小舟、半江烟雨，以及一群终于不必再被江湖记住的人。</p>
+            <div class="card-meta">
+              <span>33,760 字</span>
+              <button class="like-btn" data-likes="402">赞 402</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配“神雕销魂录”该条件的回目，请更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="world">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">WORLD</span>
+        <h2>江湖设定与世界观</h2>
+        <p>神雕销魂录并非简单续写，而是把时间线向后推了二十年。旧人渐老，新人登场，江湖的规矩也在悄悄改换——这正是本作最耐读的地方。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=1000&q=80" alt="神雕销魂录世界观配图：星河之下的群山与长路，象征江湖远行的江湖" loading="lazy" width="1000" height="667">
+        </figure>
+        <div>
+          <h3>时间线：二十年的空白</h3>
+          <p>原作留下的那段岁月，是本作最乐意填补的空隙。神雕销魂录从襄阳城破后的第三个春天写起，把散落各处的人一一寻回：有人在市井中操持一门手艺，有人在边地守着旧岗，也有人把名字彻底埋进了酒垆。</p>
+          <p>书中反复出现一个意象——销魂，不是情爱之销魂，而是刀剑入鞘之后，人心反而无所归处的那一瞬虚空。神雕销魂录正是围绕这种“空”展开叙事：曾经为天下奔走的人，如何学会为一个人、一间屋、一炉火而停留。</p>
+          <h3>势力与规矩</h3>
+          <p>本作不新造门派，而是在既有江湖的基础上做减法。旧帮派淡出，取而代之的是临时的盟约式组织：以事聚、以事散，讲信誉、讲手艺。这种松散的江湖结构，让每一次相遇都带有偶然性，也让每一次离别显得自然而然。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="people">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CHARACTERS</span>
+        <h2>人物志：神雕销魂录中的四类人影</h2>
+        <p>本作没有绝对的主角，只有不同年龄、不同处境的江湖人。他们在同一场风雪里各自作答，答案拼在一起，才是完整的神雕销魂录。</p>
+      </div>
+
+      <div class="people">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="神雕销魂录人物志配图：持剑行者的侧影，象征江湖中的守望者" loading="lazy" width="300" height="300">
+          <h3>守岗者</h3>
+          <span class="role">旧盟遗珠</span>
+          <p>曾许诺守城三年的人，如今仍在城外的坡上种树。神雕销魂录用近乎沉默的笔法写他，因为真正的承诺从来不需要回响。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="神雕销魂录人物志配图：轻装女子的背影与山风，代表漂泊的记录者" loading="lazy" width="300" height="300">
+          <h3>记录者</h3>
+          <span class="role">行游抄书人</span>
+          <p>背一箱旧纸走江湖的女子，专记他人不肯说的往事。她的簿子后来成为神雕销魂录的叙事骨架，因此本书在体例上也带着几分抄本的气味。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="神雕销魂录人物志配图：少年立于桥头的剪影，象征初入江湖者" loading="lazy" width="300" height="300">
+          <h3>初行客</h3>
+          <span class="role">无名少年</span>
+          <p>带着半部残谱上路，一路问路一路受骗。他不像旧时代的主角那般天资绝顶，却胜在肯在雪里多等一个时辰，这份耐心救过他三次。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80" alt="神雕销魂录人物志配图：中年女子的正面肖像，象征旧日故人的重逢" loading="lazy" width="300" height="300">
+          <h3>旧故人</h3>
+          <span class="role">改名之人</span>
+          <p>她换了姓氏、换了口音，也换了人生。神雕销魂录不追究她为何离开，只在那场断桥灯火里，给读者留一句未说出口的招呼。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">UPDATES</span>
+        <h2>神雕销魂录 连载动态</h2>
+        <p>年度修订、番外更新与线下雅集时间一览。所有动态均为本作内容进度说明，供读者安排阅读节奏。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>年度修订版定稿</h3>
+          <p>神雕销魂录完成第二轮通读修订，主要调整第十至第十四卷的叙事顺序，使断桥重逢一段的情感线更为连贯。修订不删减情节，仅重排段落。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-02">2026年10月2日</time>
+          <h3>番外《箫声三叠》上线</h3>
+          <p>以玉箫遗谱为线索的番外三则，分别从少年、守岗者与记录者三人的视角重述雪夜那一场相遇。番外独立成册，可置于正篇第九卷后阅读。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-08-09">2026年8月9日</time>
+          <h3>读者问答会实录</h3>
+          <p>围绕“是否有第四十位人物”的提问，作者在问答中确认：神雕销魂录的人名录最终定格在四十位，未具名者不列传，是全书刻意留下的余地。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-06-21">2026年6月21日</time>
+          <h3>人物志补完计划</h3>
+          <p>新增记录者与旧故人的长篇小传，补齐两人在正篇中未展开的前史，也让神雕销魂录的群像结构更为闭合。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="quote-box">
+        <p>“江湖最难的从来不是拔剑，而是把剑放下之后，还愿意替别人留一盏灯。”</p>
+        <cite>—— 神雕销魂录 · 终卷题记</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>读者问答</h2>
+        <p>关于神雕销魂录的阅读顺序、更新节奏与设定边界，以下为常见问题的集中说明。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>神雕销魂录需要按卷次顺序阅读吗？</summary>
+          <p>建议按卷次顺序。全书虽以分卷独立成篇的方式编排，但人物年龄、旧约与城垣线是逐卷推进的，跳读可能错过暗线呼应。若时间有限，可先从第九卷、第十三卷、第十七卷三卷入手，这三卷最接近神雕销魂录的核心气质。</p>
+        </details>
+        <details>
+          <summary>本作与原作之间是什么关系？</summary>
+          <p>神雕销魂录属于明确的衍生同人创作，不试图改写原作结局，而是在原作留下的时间空白处另起一段江湖。书中人物性格尽量贴合既有印象，新出场者则完全为本作原创。</p>
+        </details>
+        <details>
+          <summary>为什么全书人物控制在四十位？</summary>
+          <p>群像写作最容易失控的地方在于人物无节制增加。神雕销魂录在修订版中明确上限：未具名者不列传，出场即退场者压缩至三人以内。这样做的代价是部分支线偏短，好处是每个留下名字的人都有完整弧光。</p>
+        </details>
+        <details>
+          <summary>可以在哪里反馈建议或投稿番外？</summary>
+          <p>页面右下角提供意见反馈入口，可提交阅读体验、设定疑问或番外投稿设想。所有反馈会在每月下旬集中整理，重要的设定讨论会记入修订说明。</p>
+        </details>
+        <details>
+          <summary>本页点赞与收藏数据如何统计？</summary>
+          <p>页面内的点赞数、收藏状态与筛选结果均在前端即时反馈，用以展示对每一卷的读者支持度与偏好分布。个人收藏状态会保留在当前浏览会话中。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ABOUT</span>
+        <h2>关于神雕销魂录</h2>
+      </div>
+      <p>神雕销魂录是一个专注古风武侠同人创作的阅读空间。这里不追求快节奏的爽感铺陈，而是把篇幅留给人物之间的细枝末节：一盏灯、一句未出口的招呼、一段被雨打湿的旧路。</p>
+      <p>如果你喜欢刀光剑影之后仍然记得回头看一眼同行者的故事，那么神雕销魂录或许正合适。我们从襄阳西风写到归舟听雨，从少年初行写到旧人归隐，四类人影、二十七卷篇幅，最终指向同一个问题：江湖散了之后，人如何与自己的选择相处。</p>
+      <p>欢迎通过页面底部的反馈入口提出建议，也欢迎分享你在神雕销魂录里最喜欢的一句题记。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>神雕销魂录</h3>
+        <p style="font-size:.9rem;margin-bottom:.6rem;">古风武侠同人长篇 · 二十七卷 · 2026修订版</p>
+        <p style="font-size:.9rem;">以襄阳旧事为引，写群侠退隐之后的江湖余温。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#chapters">分卷目录</a></li>
+          <li><a href="#world">江湖设定</a></li>
+          <li><a href="#people">人物志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动</h3>
+        <ul>
+          <li><a href="#news">连载动态</a></li>
+          <li><a href="#faq">读者问答</a></li>
+          <li><a href="#" id="feedbackLink">意见反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>建议按卷次顺序阅读</li>
+          <li>番外可置于第九卷后</li>
+          <li>修订版不删减情节</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 神雕销魂录 阅读空间 · 内容为同人创作</span>
+      <span>关键词：神雕销魂录 · 神雕同人 · 武侠小说</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提交阅读反馈</h3>
+    <p style="font-size:.9rem;color:var(--ink-2);">你可以提交阅读体验、设定疑问或番外投稿设想，我们会集中整理。</p>
+    <form id="feedbackForm">
+      <input type="text" name="nick" placeholder="称呼（选填）" aria-label="称呼">
+      <textarea name="content" rows="4" placeholder="写下你对神雕销魂录的意见或建议……" aria-label="反馈内容" required></textarea>
+      <button class="btn btn-primary" type="submit" style="background:var(--brand);color:#fff;">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(navList.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#chapterGrid .card'));
+  var searchInput = document.getElementById('chapterSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.getAttribute('data-tag') === activeTag;
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like buttons */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      var count = liked ? base + 1 : base;
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + count;
+      showToast(liked ? '已为这一卷点赞' : '已取消点赞');
+    });
+  });
+
+  /* Feedback modal */
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){ modalMask.classList.add('open'); }
+  function closeModal(){ modalMask.classList.remove('open'); }
+  document.getElementById('feedbackLink').addEventListener('click', function(e){
+    e.preventDefault(); openModal();
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('feedbackForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    showToast('反馈已提交，感谢你对神雕销魂录的支持');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+    updateActive();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  updateActive();
+})();
+</script>
+</body>
+</html>
