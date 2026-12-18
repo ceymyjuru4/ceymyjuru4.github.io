@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>毛茸的复古老片_胶片质感影像档案_复古毛茸质感视觉美学</title>
+<meta name="description" content="毛茸的复古老片专注胶片颗粒、暖调褪色与毛茸质感影像，提供复古老片风格解析、拍摄指南与视觉档案，带你读懂毛茸复古影像美学。">
+<meta name="keywords" content="毛茸的复古老片,复古老片,胶片质感,复古影像,毛茸质感视觉">
+<title>毛茸的复古老片_胶片质感影像档案_复古毛茸质感视觉美学</title>
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a5230;
+  --brand-2:#b9833f;
+  --brand-3:#e0b878;
+  --ink:#241c16;
+  --ink-2:#4a3d33;
+  --paper:#f4efe6;
+  --paper-2:#eae2d3;
+  --line:#d8cbb6;
+  --accent:#3d5a4c;
+  --shadow:0 10px 30px rgba(60,40,20,.12);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;
+  line-height:1.85;
+  font-size:clamp(15px,1.1vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:#1d1610}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,239,230,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,2vw,1.45rem);font-weight:700;letter-spacing:.06em;
+  color:var(--ink);display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo .dot{
+  width:1.4rem;height:1.4rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-3),var(--brand) 70%);
+  box-shadow:0 0 0 3px rgba(122,82,48,.15);
+  flex:none;
+}
+.nav-links{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:inline-block;padding:.45rem .78rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .25s,color .25s,transform .25s;
+}
+.nav-links a:hover{background:var(--paper-2);color:var(--brand);transform:translateY(-1px)}
+.nav-links a.active{background:var(--brand);color:#fff8ec}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:transparent;color:var(--ink-2);
+  width:2.3rem;height:2.3rem;border-radius:50%;cursor:pointer;font-size:1rem;
+  display:grid;place-items:center;transition:.25s;
+}
+.icon-btn:hover{background:var(--brand);color:#fff8ec;border-color:var(--brand)}
+.menu-toggle{display:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(224,184,120,.45),transparent 55%),
+    radial-gradient(circle at 86% 10%,rgba(61,90,76,.22),transparent 50%),
+    linear-gradient(160deg,#efe6d7,#e4d8c4 60%,#dcceb8);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.3rem);line-height:1.25;margin:.3rem 0 1rem;letter-spacing:.02em;
+}
+.hero h1 span{color:var(--brand);position:relative}
+.hero h1 span::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;
+  background:rgba(224,184,120,.55);z-index:-1;border-radius:3px;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--brand);
+  border:1px solid var(--brand);border-radius:999px;padding:.18rem .8rem;text-transform:uppercase;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;font-family:inherit;
+  border-radius:999px;padding:.7rem 1.4rem;font-size:.95rem;border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff8ec;box-shadow:var(--shadow)}
+.btn-primary:hover{background:#63401f;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand);color:#fff8ec}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid rgba(120,90,50,.22);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;filter:sepia(.28) saturate(.92) contrast(1.04)}
+.hero-visual::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 3px);
+  pointer-events:none;
+}
+.film-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(36,28,22,.78);color:#f6ece0;
+  border-radius:10px;padding:.45rem .8rem;font-size:.78rem;letter-spacing:.12em;backdrop-filter:blur(4px);
+}
+
+/* Section base */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .kicker{font-size:.78rem;letter-spacing:.22em;color:var(--brand-2);font-weight:700}
+.sec-head h2{font-size:clamp(1.45rem,3vw,2.1rem);margin:.35rem 0 .7rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;min-width:min(320px,100%)}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.92rem;background:transparent;flex:1;color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.32rem .85rem;font-size:.84rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff8ec}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(16.5rem,1fr));gap:1.4rem}
+.card{
+  background:#fffdf9;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(80,55,25,.07);
+  transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;filter:sepia(.22) saturate(.95);transition:transform .5s,filter .5s}
+.card:hover .thumb img{transform:scale(1.05);filter:sepia(.1) saturate(1.02)}
+.card .cat{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(36,28,22,.72);color:#f6ece0;
+  font-size:.72rem;letter-spacing:.1em;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(3px);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.5}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:#7c6a58}
+.like-btn,.fav-btn{
+  background:transparent;border:none;cursor:pointer;font-family:inherit;font-size:.82rem;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .35rem;border-radius:8px;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{background:var(--paper);color:var(--brand)}
+.like-btn.liked{color:#b3411f;font-weight:700}
+.fav-btn.on{color:var(--accent);font-weight:700}
+.card.hidden{display:none}
+.empty{color:var(--ink-2);text-align:center;padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);grid-column:1/-1}
+
+/* Feature / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split .media{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(120,90,50,.2)}
+.split .media img{aspect-ratio:5/4;object-fit:cover;filter:sepia(.25) contrast(1.03)}
+.list-check{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.list-check li{position:relative;padding-left:1.9rem;color:var(--ink-2);font-size:.95rem}
+.list-check li::before{
+  content:"◆";position:absolute;left:0;top:.1em;color:var(--brand-2);font-size:.78rem;
+}
+
+/* Timeline */
+.timeline{display:grid;gap:1.1rem;margin-top:1.4rem}
+.tl-item{
+  display:grid;grid-template-columns:6.5rem 1fr;gap:1.1rem;background:#fffdf9;
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:transform .3s,border-color .3s;
+}
+.tl-item:hover{transform:translateX(5px);border-color:var(--brand-2)}
+.tl-year{font-weight:700;color:var(--brand);font-size:1.02rem;letter-spacing:.04em}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1.2rem;margin-top:1.6rem}
+.stat{
+  background:#fffdf9;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;text-align:center;
+  transition:transform .3s,box-shadow .3s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;margin-top:1.5rem}
+.faq-item{background:#fffdf9;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;font-family:inherit;
+  font-size:.98rem;padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{transition:transform .3s;color:var(--brand-2);font-size:1.2rem;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#3d5a4c,#2c4436);color:#edf3ee;border-radius:22px;
+  padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff}
+.cta-band p{margin:0;color:#cfe0d5;font-size:.95rem;max-width:38em}
+.cta-band .btn-primary{background:var(--brand-3);color:#2a1c0d}
+.cta-band .btn-primary:hover{background:#f0cf98}
+
+/* Footer */
+footer.site{background:#241c16;color:#cdbfae;padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h4{color:#f4e9db;font-size:.98rem;margin:0 0 .9rem;letter-spacing:.06em}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer.site a{color:#cdbfae;font-size:.9rem;transition:color .2s}
+footer.site a:hover{color:var(--brand-3)}
+footer.site p{font-size:.9rem;margin:.4rem 0 0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9c8c7a;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;pointer-events:none;
+  background:rgba(36,28,22,.94);color:#f6ece0;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  z-index:200;transition:.3s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(30,22,15,.6);display:grid;place-items:center;padding:1.2rem;
+  z-index:150;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{
+  background:#fffdf9;border-radius:18px;max-width:min(34rem,92vw);width:100%;padding:1.8rem;position:relative;
+  box-shadow:0 24px 60px rgba(30,20,10,.35);transform:translateY(10px);transition:transform .25s;
+}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:transparent;font-size:1.3rem;cursor:pointer;color:var(--ink-2);
+}
+.modal-close:hover{color:var(--brand)}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;
+  font-size:.92rem;background:#fff;margin-bottom:.7rem;color:var(--ink);
+}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:120;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--brand);background:var(--brand);color:#fff8ec;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#63401f}
+
+/* Responsive */
+@media (max-width:1024px){
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:grid}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:var(--paper);border-bottom:1px solid var(--line);padding:.6rem 5vw 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;border-radius:10px}
+  .navbar{position:relative}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+  .tl-item{grid-template-columns:1fr;gap:.35rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"毛茸的复古老片",
+      "url":"https://maorong-oldfilm.example.com/",
+      "description":"毛茸的复古老片专注胶片颗粒、暖调褪色与毛茸质感影像的资料与拍摄指南。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://maorong-oldfilm.example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "name":"毛茸的复古老片",
+      "logo":"https://maorong-oldfilm.example.com/logo.png",
+      "description":"以毛茸的复古老片为核心的影像美学品牌，整理胶片质感、褪色调色与毛茸细节的视觉语言。",
+      "url":"https://maorong-oldfilm.example.com/"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <nav class="navbar wrap" aria-label="主导航">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>毛茸的复古老片</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#features">影像档案</a></li>
+      <li><a href="#aesthetic">毛茸质感</a></li>
+      <li><a href="#timeline">年代脉络</a></li>
+      <li><a href="#guide">拍摄指南</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="btnShare" type="button" aria-label="复制本页链接" title="复制本页链接">🔗</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Old Film Aesthetic</span>
+      <h1 id="heroTitle">毛茸的复古老片，<span>让时间长出柔软的颗粒</span></h1>
+      <p class="lead">毛茸的复古老片不是简单的褪色滤镜，而是一整套关于光线、颗粒、绒毛边缘与年代记忆的影像语言。我们以档案视角记录胶片质感如何改变一张照片的温度，也把可复用的拍摄与调色方法整理成清晰的指南，供每一位喜欢复古影像的人查阅、比较与练习。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#features">浏览影像档案</a>
+        <a class="btn btn-ghost" href="#guide">学习拍摄指南</a>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80" alt="毛茸的复古老片风格：暖调褪色胶片影像，画面带有细密颗粒与柔和毛茸边缘">
+      <figcaption class="film-badge">ISO 400 · 暖调褪色 · 毛茸颗粒</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="features" aria-labelledby="featuresTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FILM ARCHIVE</span>
+      <h2 id="featuresTitle">影像档案：一组关于毛茸的复古老片的观察样本</h2>
+      <p>以下样本覆盖人像、街景、静物与自然四类题材，每一则都用同一套观察维度拆解：颗粒粗细、高光溢出、暗部毛茸感与整体褪色倾向。你可以用搜索或标签快速筛选，找到与自己手头素材最接近的那一类。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" placeholder="搜索样本标题或关键词，如 颗粒 / 街头 / 人像" aria-label="搜索影像档案样本">
+      </div>
+      <div class="tags" id="tagBar" role="group" aria-label="样本标签筛选">
+        <button class="tag on" data-tag="all" type="button">全部</button>
+        <button class="tag" data-tag="人像" type="button">人像</button>
+        <button class="tag" data-tag="街头" type="button">街头</button>
+        <button class="tag" data-tag="静物" type="button">静物</button>
+        <button class="tag" data-tag="自然" type="button">自然</button>
+      </div>
+    </div>
+
+    <div class="cards" id="cardGrid">
+      <article class="card" data-tags="人像" data-keywords="毛茸 复古老片 人像 颗粒 暖调 睫毛 绒毛">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=900&q=80" alt="毛茸的复古老片人像样本：逆光下发丝与睫毛边缘泛出绒毛感，暖调褪色">
+          <span class="cat">人像</span>
+        </div>
+        <div class="card-body">
+          <h3>逆光发丝：绒毛边缘的暖光记录</h3>
+          <p>侧逆光让发丝和睫毛形成一圈毛茸茸的亮边，配合低对比与细颗粒，人物的皮肤质感被柔化，年代感自然浮现。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="街头" data-keywords="毛茸 复古老片 街头 路灯 夜色 颗粒 褪色">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=80" alt="毛茸的复古老片街头样本：夜间路灯下的旧街道，画面颗粒明显、暗部带绒毛扩散">
+          <span class="cat">街头</span>
+        </div>
+        <div class="card-body">
+          <h3>夜街路灯：暗部扩散的绒毛光晕</h3>
+          <p>高光在灯罩周围轻微溢出，暗部被颗粒填满，形成一层柔软的绒毛状扩散。这种老片街景最适合记录有雾气的夜晚。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">96</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="静物" data-keywords="毛茸 复古老片 静物 织物 毛毯 褪色 柔和">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=80" alt="毛茸的复古老片静物样本：老旧织物与毛毯，暖调褪色，纤维边缘柔软">
+          <span class="cat">静物</span>
+        </div>
+        <div class="card-body">
+          <h3>旧织物：纤维与胶片的双重柔软</h3>
+          <p>毛毯、羊毛与绒布本身具备毛茸质感，叠加上胶片的低锐度与暖褪色，静物照片会呈现出一种可触摸的年代气息。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">74</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="自然" data-keywords="毛茸 复古老片 自然 草叶 露水 逆光 颗粒">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80" alt="毛茸的复古老片自然样本：逆光中的草叶与绒毛颗粒，暖色褪调">
+          <span class="cat">自然</span>
+        </div>
+        <div class="card-body">
+          <h3>草叶逆光：把阳光拍成绒毛</h3>
+          <p>清晨的露水与逆光草叶，边缘细毛被照亮，再叠加胶片颗粒，毛茸的复古老片感在自然题材里最为纯净。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">112</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="人像" data-keywords="毛茸 复古老片 毛衣 人像 柔和 褪色 暖光">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="毛茸的复古老片人像样本：穿着毛衣的人物，暖调褪色，毛茸质感的衣领与柔和散景">
+          <span class="cat">人像</span>
+        </div>
+        <div class="card-body">
+          <h3>毛衣与散景：复古肖像的日常感</h3>
+          <p>针织毛衣的毛茸质感与复古相机的大光圈散景互为呼应，色调向暖黄偏移，照片会显得像翻出来的旧家庭相册。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">143</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="街头" data-keywords="毛茸 复古老片 老城区 墙面 颗粒 褪色 胶片">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=80" alt="毛茸的复古老片街头样本：老城区墙面与窗框，颗粒明显、暖调褪色">
+          <span class="cat">街头</span>
+        </div>
+        <div class="card-body">
+          <h3>老墙窗框：颗粒里的时间痕迹</h3>
+          <p>斑驳墙面在粗糙颗粒下更容易读出年代感。降低饱和、保留暖中间调，能让普通街角变成一帧可收藏的毛茸老片。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">88</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="静物" data-keywords="毛茸 复古老片 旧相机 皮套 静物 磨损 颗粒">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1495707902641-75cac588d2e9?auto=format&fit=crop&w=900&q=80" alt="毛茸的复古老片静物样本：磨损皮套的旧相机，暖光与颗粒突出年代质感">
+          <span class="cat">静物</span>
+        </div>
+        <div class="card-body">
+          <h3>旧相机皮套：磨损本身就是滤镜</h3>
+          <p>拍摄老相机时，皮套的磨痕、金属的氧化与镜片镀膜反光都是天然质感来源，再叠加颗粒即可完成一次毛茸的复古老片记录。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">69</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="自然" data-keywords="毛茸 复古老片 树林 雾气 低对比 褪色 胶片">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="毛茸的复古老片自然样本：晨雾树林，低对比暖调，树冠边缘呈现毛茸扩散">
+          <span class="cat">自然</span>
+        </div>
+        <div class="card-body">
+          <h3>晨雾树林：低对比的毛茸光雾</h3>
+          <p>雾气让树冠边缘自然扩散，画面呈现毛茸茸的柔和边界。复古老片的褪色调色与雾天天然相配，层次温和而不闷。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">105</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyTip" hidden>没有找到匹配的样本，试试更换关键词或切换标签。</p>
+  </div>
+</section>
+
+<section id="aesthetic" class="alt" aria-labelledby="aestheticTitle">
+  <div class="wrap split">
+    <figure class="media">
+      <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1000&q=80" alt="毛茸的复古老片质感示例：侧光下的绒毛表面与宽幅胶片颗粒线条">
+    </figure>
+    <div>
+      <span class="kicker">TEXTURE NOTES</span>
+      <h2 id="aestheticTitle">毛茸质感：为什么老片会显得柔软</h2>
+      <p>所谓毛茸的复古老片，核心并不只是加一层颗粒。真正决定观感的是三件事同时发生：胶片颗粒在中间调最密，高光轻微溢出，暗部边缘发生低幅度扩散。三者叠加后，物体轮廓不再是锐利的线，而是像被细绒毛包围的过渡带。</p>
+      <p>这也解释了为什么同样的场景，用复古老片方式记录会比数字原图更“慢”：画面信息被柔化后，观者的注意力从细节转向气氛，从锐度转向温度。对于人物、织物、植物和雾气这类本来就带绒毛感的对象，这种处理尤为自然。</p>
+      <ul class="list-check">
+        <li><strong>颗粒位置</strong>：把颗粒重心放在中间调，暗部保留一点密度，高光区域则尽量干净。</li>
+        <li><strong>高光溢出</strong>：让最亮处稍微失去边界，形成柔和的毛茸扩散，而非硬切的白。</li>
+        <li><strong>褪色调色</strong>：整体向暖黄与浅棕偏移，同时压低饱和度，避免颜色抢走质感。</li>
+        <li><strong>对比控制</strong>：降低硬对比，把层次留给柔和的灰阶过渡。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="timeline" aria-labelledby="timelineTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">HISTORY</span>
+      <h2 id="timelineTitle">年代脉络：毛茸的复古老片如何成为一种审美</h2>
+      <p>从家庭相册到城市街拍，复古老片的毛茸质感在过去几十年里不断被重新解释。下面按时间顺序整理几个关键阶段，帮助你理解今天的复古影像语言从何而来。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-year">1970s</div>
+        <div>
+          <h3>家庭相册的暖黄阶段</h3>
+          <p>冲印药水与相纸老化让照片普遍偏暖发黄，边缘略显毛茸。这一时期的影像奠定了“旧照片就该是暖色”的直觉印象。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1980s</div>
+        <div>
+          <h3>高颗粒消费胶卷的普及</h3>
+          <p>感光度更高的胶卷进入日常拍摄，颗粒变粗，夜景与室内照片出现明显的绒毛扩散，街头摄影因此获得了新的情绪表达。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1990s</div>
+        <div>
+          <h3>一次性相机的随手美学</h3>
+          <p>塑料镜头带来的低锐度与边缘模糊，被后来的复古影像爱好者视为毛茸质感的天然来源，也让复古老片从“旧”变成“风格”。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2000s</div>
+        <div>
+          <h3>数码年代的回望</h3>
+          <p>数码影像变得清晰后，人们开始主动寻找颗粒、褪色与绒毛边缘，毛茸的复古老片逐渐成为一种被独立命名的审美取向。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2010s</div>
+        <div>
+          <h3>滤镜与胶片模拟工具兴起</h3>
+          <p>调色软件与手机滤镜把胶片颗粒、褪色调色标准化，复古老片的门槛大幅降低，也让质感细节的讨论更加细化。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2020s</div>
+        <div>
+          <h3>从滤镜回到真实质感</h3>
+          <p>越来越多创作者重新使用真实胶片与织物、毛发等毛茸对象，追求颗粒与材质相互印证的复古老片效果，影像审美回到材质本身。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats" aria-label="影像档案数据概览">
+      <div class="stat"><b>8</b><span>精选样本档案</span></div>
+      <div class="stat"><b>4</b><span>题材分类维度</span></div>
+      <div class="stat"><b>6</b><span>年代脉络节点</span></div>
+      <div class="stat"><b>360+</b><span>读者收藏与点赞</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="guide" class="alt" aria-labelledby="guideTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">HOW TO</span>
+      <h2 id="guideTitle">拍摄指南：拍出毛茸的复古老片质感</h2>
+      <p>无论使用胶片相机还是数码设备，都可以通过光线、对象与后期三层控制，稳定复现毛茸的复古老片气氛。以下步骤按实际拍摄顺序排列，适合第一次尝试的人照做。</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-body">
+          <h3>第一步 · 找对光线</h3>
+          <p>优先选择侧逆光与散射光。逆光能照亮发丝、草叶、织物纤维，形成天然的毛茸亮边；散射光则让暗部更柔和，为颗粒扩散留出空间。尽量避免正午硬光直射，它会压掉毛茸质感需要的过渡层次。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>第二步 · 选择毛茸对象</h3>
+          <p>人物发丝、睫毛、针织毛衣、羊毛毯、蒲公英、露水草叶、旧织物与雾气都是理想对象。让这些材质占据画面三分之一以上，复古老片的质感会更有依据，而不是只靠后期堆叠。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>第三步 · 控制曝光</h3>
+          <p>稍微欠曝半档到一档，可以保住高光边缘的毛茸扩散，同时让中间调更耐看。拍摄人物时可以用较慢快门配合轻微手抖，得到自然的边缘模糊，但注意别让主体失焦过度。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>第四步 · 调色收尾</h3>
+          <p>先在暗部与中间调加细颗粒，再压低饱和度，最后把白平衡往暖黄方向轻推。高光保持微溢而不死白，暗部保留一点绒毛密度，毛茸的复古老片就完成了。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>第五步 · 检查与对比</h3>
+          <p>把成片与档案样本并排查看，重点比较颗粒分布、暗部扩散和整体色温。如果画面显得脏或噪点单薄，优先降低颗粒强度，再微调对比，避免为了复古而牺牲干净度。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>第六步 · 归档与复用</h3>
+          <p>为每组成片保留参数记录：光线方向、颗粒强度、褪色幅度与对象材质。多次积累后，你会拥有一套属于自己的毛茸的复古老片调色配方，拍摄效率也会明显提高。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">常见问答：关于毛茸的复古老片</h2>
+      <p>以下问题来自读者咨询，集中在设备选择、颗粒强度与后期方向，点击即可展开查看解答。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">没有胶片相机，也能拍出毛茸的复古老片效果吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。数码设备配合正确的光线与后期，同样能实现毛茸边缘与暖调褪色。关键是先拍到真实的绒毛质感（如发丝逆光、织物纤维），再在后期添加细腻颗粒与轻微高光溢出，避免只靠滤镜模仿。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">颗粒越粗，复古老片感就越强吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不是。颗粒过粗会让画面显得脏乱，尤其在人物面部容易破坏皮肤过渡。更稳妥的做法是把颗粒重心放在中间调，强度控制在不影响主体清晰度的范围内，让毛茸感来自边缘扩散而非噪点堆砌。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么复古老片总喜欢偏暖黄调？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>一方面是早期相纸与冲印药水老化后的自然偏色，另一方面暖黄调能放大模糊、颗粒与绒毛带来的柔软错觉。实际操作时不必一味加黄，保持中间调偏移、高光微暖即可。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">哪些题材不适合复古老片质感？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>需要强调锐利细节的题材，例如建筑结构记录、产品细节展示，通常不适合过强的毛茸处理。若想保留复古气质，可以减弱颗粒与扩散幅度，只保留暖调褪色的部分。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断一张复古老片是质感还是滤镜？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>观察边缘：真实质感的毛茸来自被光照亮的纤维与合理的光学扩散，暗部会随材质变化；而滤镜往往在所有边缘统一打糊，颗粒分布也不随亮度变化。并排对比档案样本会更容易分辨。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="ctaTitle">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2 id="ctaTitle">把你的毛茸的复古老片也纳入档案</h2>
+        <p>如果你拍到了满意的复古影像样本，欢迎通过投稿入口提交，我们会围绕颗粒、毛茸边缘与褪色调色做一次公开点评，并挑选优秀作品收入影像档案。</p>
+      </div>
+      <button class="btn btn-primary" id="btnSubmit" type="button">进入投稿入口</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>毛茸的复古老片</h4>
+        <p>一个围绕胶片颗粒、暖调褪色与毛茸质感影像的档案站点，记录复古老片的观察样本、年代脉络与拍摄方法。</p>
+        <p>本站内容以影像美学交流为主，样本图用于质感示意。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#features">影像档案</a></li>
+          <li><a href="#aesthetic">毛茸质感</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多栏目</h4>
+        <ul>
+          <li><a href="#timeline">年代脉络</a></li>
+          <li><a href="#guide">拍摄指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#ctaTitle" id="footSubmit">作品投稿</a></li>
+          <li><a href="#top" id="footCopy">复制本页链接</a></li>
+          <li><a href="#features">阅读档案样本</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 毛茸的复古老片 · 影像美学档案</span>
+      <span>关键词：复古老片 · 胶片颗粒 · 毛茸质感</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>请填写作品标题与一句质感说明，我们会尽快安排档案编辑查看。</p>
+    <input type="text" id="subTitle" placeholder="作品标题，例如：晨雾里的毛茸草叶" aria-label="作品标题">
+    <textarea id="subDesc" rows="3" placeholder="简述光线方向、颗粒强度与你想要的复古老片气氛" aria-label="作品说明"></textarea>
+    <button class="btn btn-primary" id="subSend" type="button">提交投稿</button>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索 + 标签筛选
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var qOk = !q || kw.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      card.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown > 0;
+  }
+
+  tagBar.addEventListener('click', function(e){
+    if(e.target.classList.contains('tag')){
+      Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(b){ b.classList.remove('on'); });
+      e.target.classList.add('on');
+      activeTag = e.target.getAttribute('data-tag');
+      applyFilter();
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var cur = parseInt(num.textContent, 10);
+      num.textContent = liked ? cur + 1 : cur - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞这张毛茸的复古老片样本' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏，可在档案中反复查看' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('btnShare').addEventListener('click', copyLink);
+  document.getElementById('footCopy').addEventListener('click', function(e){ e.preventDefault(); copyLink(); });
+
+  // 投稿弹窗
+  var modal = document.getElementById('modal');
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('subTitle').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  document.getElementById('btnSubmit').addEventListener('click', openModal);
+  document.getElementById('footSubmit').addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+  document.getElementById('subSend').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){ showToast('请先填写作品标题'); return; }
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subDesc').value = '';
+    closeModal();
+    showToast('投稿已收到，感谢你分享毛茸的复古老片');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = ['top','features','aesthetic','timeline','guide','faq'];
+  var linkMap = {};
+  Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){
+    linkMap[a.getAttribute('href').slice(1)] = a;
+  });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          Object.keys(linkMap).forEach(function(k){ linkMap[k].classList.remove('active'); });
+          if(linkMap[id]) linkMap[id].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
